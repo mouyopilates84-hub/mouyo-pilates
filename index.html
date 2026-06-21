@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mou-Yo Pilates | Salud, Fuerza y Equilibrio</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Outfit', sans-serif; scroll-behavior: smooth; }
+        .bg-mouyo-pink { background-color: #F7D6D8; }
+        .text-mouyo-pink { color: #E8A3A7; }
+        .border-mouyo-pink { border-color: #F7D6D8; }
+        
+        /* Botones personalizados */
+        .btn-mouyo { background-color: #E8A3A7; color: white; border-radius: 9999px; font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; transition: all 0.3s ease; }
+        .btn-mouyo:hover { background-color: #D58E92; transform: translateY(-2px); box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1); }
+        
+        /* Botón Instagram Gradient */
+        .btn-insta { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color: white; transition: all 0.3s ease; }
+        .btn-insta:hover { transform: scale(1.05); filter: brightness(1.1); }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800 antialiased">
+
+    <nav class="bg-white/90 backdrop-blur-md shadow-sm sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="#inicio" class="flex items-center space-x-2">
+                <img src="logo_pilates_mouyo.png" alt="Logo Mou-Yo" class="h-10">
+                <span class="text-xl font-bold tracking-widest text-stone-700 hidden md:block">MOU-YO</span>
+            </a>
+            <div class="hidden md:flex space-x-6 text-sm font-medium text-stone-600 items-center">
+                <a href="#equipo" class="hover:text-mouyo-pink transition">Instructor@s</a>
+                <a href="#horarios" class="hover:text-mouyo-pink transition">Horarios</a>
+                <a href="#reserva" class="hover:text-mouyo-pink transition">Reserva</a>
+                <a href="https://www.instagram.com/mou_yo9?igsh=MTdmNXg3NG1tcjMzcg==" target="_blank" class="text-xl hover:text-pink-600 transition"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <a href="#reserva" class="btn-mouyo px-6 py-2.5 shadow-sm">Agendar Clase</a>
+        </div>
+    </nav>
+
+    <header id="inicio" class="relative bg-mouyo-pink/20 py-24 px-4 text-center overflow-hidden">
+        <div class="max-w-3xl mx-auto relative z-10">
+            <span class="text-xs font-bold uppercase tracking-widest text-stone-500 mb-3 block">Estudio de Pilates Reformer</span>
+            <h1 class="text-5xl md:text-6xl font-light tracking-tight text-stone-900 mb-6 leading-tight">
+                Fluye, respira y encuentra tu <span class="font-semibold">centro.</span>
+            </h1>
+            <p class="text-stone-600 md:text-lg mb-8 max-w-2xl mx-auto leading-relaxed">
+                Transforma tu cuerpo sin estrés. Un espacio "chill" enfocado en tu postura, fuerza y paz mental. Máximo 4 personas por sesión.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#reserva" class="btn-mouyo px-8 py-3.5 shadow-md">Clase de Prueba</a>
+                <a href="https://www.instagram.com/mou_yo9?igsh=MTdmNXg3NG1tcjMzcg==" target="_blank" class="btn-insta px-8 py-3.5 rounded-full font-semibold text-sm uppercase tracking-wider shadow-md flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-instagram text-lg"></i> Conócenos
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-12 bg-white border-y border-stone-100">
+        <div class="max-w-5xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-8 divide-y md:divide-y-0 md:divide-x divide-stone-100">
+            <div class="text-center px-4">
+                <div class="text-mouyo-pink text-2xl mb-3"><i class="fa-solid fa-leaf"></i></div>
+                <h3 class="text-xs font-bold uppercase tracking-widest text-stone-400 mb-2">Inspiración Diaria</h3>
+                <p id="frase-dia" class="text-xl font-light italic text-stone-700">"Cargando buena vibra..."</p>
+            </div>
+            <div class="text-center px-4 pt-8 md:pt-0">
+                <div class="text-mouyo-pink text-2xl mb-3"><i class="fa-solid fa-face-grin-squint"></i></div>
+                <h3 class="text-xs font-bold uppercase tracking-widest text-stone-400 mb-2">Realidad del Estudio</h3>
+                <p id="chiste-dia" class="text-lg font-medium text-stone-600">"Cargando humor..."</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="equipo" class="py-20 px-4 bg-stone-50 max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-light text-stone-800 mb-2">Quienes te guían</h2>
+            <p class="text-stone-500 text-sm">Expertas en alinear tu cuerpo y tu energía.</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            <div class="bg-white p-8 rounded-3xl shadow-sm text-center border border-stone-100 hover:border-mouyo-pink transition duration-300">
+                <div class="w-24 h-24 bg-mouyo-pink/30 rounded-full mx-auto mb-4 flex items-center justify-center text-3xl text-mouyo-pink">
+                    <i class="fa-solid fa-user-astronaut"></i> </div>
+                <h3 class="text-xl font-semibold mb-1">Nombre Instructora 1</h3>
+                <p class="text-xs uppercase tracking-wider text-stone-400 mb-4">Especialista en Biomecánica</p>
+                <p class="text-sm text-stone-500 leading-relaxed">"Mi objetivo es que salgas de la clase sintiéndote 5 centímetros más alta y sin estrés en los hombros."</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-3xl shadow-sm text-center border border-stone-100 hover:border-mouyo-pink transition duration-300">
+                <div class="w-24 h-24 bg-mouyo-pink/30 rounded-full mx-auto mb-4 flex items-center justify-center text-3xl text-mouyo-pink">
+                    <i class="fa-solid fa-user-ninja"></i>
+                </div>
+                <h3 class="text-xl font-semibold mb-1">Nombre Instructora 2</h3>
+                <p class="text-xs uppercase tracking-wider text-stone-400 mb-4">Especialista en Flow & Core</p>
+                <p class="text-sm text-stone-500 leading-relaxed">"Te haré sudar de forma tan relajada que ni te darás cuenta hasta que veas los resultados en el espejo."</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="horarios" class="bg-white py-20 px-4">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-light text-center text-stone-800 mb-2">Tu momento del día</h2>
+            <p class="text-center text-stone-500 text-sm mb-12">Clases de 50 minutos. Cupo limitado a 4 camas.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-stone-50 p-8 rounded-2xl border border-stone-100">
+                    <h4 class="font-semibold text-mouyo-pink uppercase tracking-wider text-sm mb-4"><i class="fa-solid fa-sun mr-2"></i>Mañanas</h4>
+                    <ul class="space-y-3 text-stone-600">
+                        <li class="flex justify-between border-b border-stone-200 pb-2"><span>Lunes, Miérc, Viernes</span> <strong>07:00 AM - 11:00 AM</strong></li>
+                        <li class="flex justify-between border-b border-stone-200 pb-2"><span>Martes y Jueves</span> <strong>08:00 AM - 10:00 AM</strong></li>
+                        <li class="flex justify-between"><span>Sábados (Flow)</span> <strong>09:00 AM - 12:00 PM</strong></li>
+                    </ul>
+                </div>
+                <div class="bg-stone-50 p-8 rounded-2xl border border-stone-100">
+                    <h4 class="font-semibold text-mouyo-pink uppercase tracking-wider text-sm mb-4"><i class="fa-solid fa-moon mr-2"></i>Tardes</h4>
+                    <ul class="space-y-3 text-stone-600">
+                        <li class="flex justify-between border-b border-stone-200 pb-2"><span>Lunes a Jueves</span> <strong>04:00 PM - 08:00 PM</strong></li>
+                        <li class="flex justify-between border-b border-stone-200 pb-2"><span>Viernes (Chill Edition)</span> <strong>04:00 PM - 07:00 PM</strong></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reserva" class="py-20 px-4 max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
+        
+        <div class="bg-mouyo-pink/10 p-8 rounded-3xl border border-mouyo-pink/30">
+            <h3 class="text-2xl font-light text-stone-800 mb-4">Asegura tu Cama</h3>
+            <p class="text-stone-600 text-sm mb-6">El cupo es ultra limitado. Para confirmar tu asistencia a la clase de prueba o pagar tu mensualidad, realiza tu transferencia a esta cuenta y envíanos el comprobante.</p>
+            
+            <div class="bg-white p-6 rounded-2xl shadow-sm text-sm text-stone-700 space-y-3">
+                <div class="flex items-center gap-2 mb-2 text-mouyo-pink font-semibold">
+                    <i class="fa-solid fa-building-columns"></i> Datos Bancarios
+                </div>
+                <p>Banco: <strong class="text-stone-900">BBVA Bancomer</strong></p>
+                <p>Beneficiario: <strong class="text-stone-900">Nombre del Titular Aquí</strong></p>
+                <p>Cuenta / Tarjeta: <strong class="text-stone-900">4152 3131 0000 0000</strong></p>
+                <p>CLABE: <strong class="text-stone-900">012 345 67890123456 7</strong></p>
+                <p class="text-xs text-stone-400 mt-4">*Concepto: Tu Nombre + Pilates</p>
+            </div>
+        </div>
+
+        <div class="bg-white p-8 rounded-3xl shadow-xl border border-stone-100 relative">
+            <h3 class="text-2xl font-light text-center text-stone-900 mb-6">Agenda Rápida</h3>
+            
+            <form id="formReserva" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-stone-500 mb-1">Tu Nombre</label>
+                    <input type="text" required class="w-full px-4 py-3 rounded-xl bg-stone-50 border border-stone-200 text-sm focus:outline-none focus:ring-2 focus:ring-mouyo-pink" placeholder="¿Cómo te decimos?">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-stone-500 mb-1">WhatsApp</label>
+                    <input type="tel" required class="w-full px-4 py-3 rounded-xl bg-stone-50 border border-stone-200 text-sm focus:outline-none focus:ring-2 focus:ring-mouyo-pink" placeholder="Para confirmar tu clase">
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-stone-500 mb-1">Día</label>
+                        <input type="date" required class="w-full px-4 py-3 rounded-xl bg-stone-50 border border-stone-200 text-sm focus:outline-none focus:ring-2 focus:ring-mouyo-pink">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-stone-500 mb-1">Hora</label>
+                        <select class="w-full px-4 py-3 rounded-xl bg-stone-50 border border-stone-200 text-sm focus:outline-none focus:ring-2 focus:ring-mouyo-pink">
+                            <option>07:00 AM</option>
+                            <option>08:00 AM</option>
+                            <option>09:00 AM</option>
+                            <option>04:00 PM</option>
+                            <option>05:00 PM</option>
+                            <option>06:00 PM</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" class="w-full btn-mouyo py-4 mt-4 shadow-md text-sm">
+                    Solicitar Espacio
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-stone-900 text-stone-400 py-12 px-4 text-center">
+        <div class="max-w-4xl mx-auto flex flex-col items-center">
+            <img src="logo_pilates_mouyo.png" alt="Logo Mou-Yo" class="h-12 mb-6 opacity-80 grayscale hover:grayscale-0 transition duration-300">
+            <p class="mb-6 text-sm">Marfil, Guanajuato, México.</p>
+            
+            <a href="https://www.instagram.com/mou_yo9?igsh=MTdmNXg3NG1tcjMzcg==" target="_blank" class="text-3xl text-white hover:text-mouyo-pink transition mb-8">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <div class="w-full border-t border-stone-800 pt-8 text-xs flex flex-col md:flex-row justify-between items-center text-stone-500">
+                <p>&copy; 2026 Mou-Yo Pilates. Todos los derechos reservados.</p>
+                <p class="mt-2 md:mt-0">Desarrollado con <i class="fa-solid fa-heart text-mouyo-pink mx-1"></i> y buen flow.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5214731234567?text=Hola!%20Vengo%20de%20la%20página%20web%20y%20quiero%20agendar%20mi%20clase%20en%20Mou-Yo" target="_blank" class="fixed bottom-6 right-6 bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-2xl z-50 hover:bg-[#1EBE5D] hover:scale-110 transition-transform duration-300">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Lista de frases inspiradoras
+        const frasesInspiradoras = [
+            "La mente es el arquitecto de tu cuerpo.",
+            "Eres tan joven como la flexibilidad de tu columna.",
+            "El control físico es el primer paso para la paz mental.",
+            "Respira. Es el primer acto de la vida y el último.",
+            "Pilates no es solo ejercicio, es una forma de habitarte.",
+            "Tu centro es tu ancla en medio del caos diario.",
+            "El movimiento cura, la quietud estanca.",
+            "Haz de tu cuerpo el lugar más seguro en el que habitas."
+        ];
+
+        // Lista de chistes / realidades yogis
+        const chistesYogis = [
+            "Namasté: Mi alma reconoce a tu alma, pero mi cuerpo quiere chilaquiles.",
+            "Perdón por la cara que puse cuando dijiste 'sostengan 10 segundos más'.",
+            "Vengo a Pilates para tener la flexibilidad de esquivar mis responsabilidades.",
+            "Inhala paciencia, exhala las ganas de matar a tu jefe.",
+            "Hago Reformer para que mi columna no suene como galleta crujiente.",
+            "Savasana: El único momento donde mi mente se calla (o piensa en la cena).",
+            "Mi nivel de Pilates: Tiemblo como gelatina pero con mucha elegancia.",
+            "Equilibrio es tomar agua verde en la mañana y una chelita en la noche."
+        ];
+
+        // Lógica para elegir la frase según el día del mes
+        const diaDelMes = new Date().getDate();
+        
+        const fraseElegida = frasesInspiradoras[diaDelMes % frasesInspiradoras.length];
+        const chisteElegido = chistesYogis[diaDelMes % chistesYogis.length];
+
+        // Insertar en la página
+        document.getElementById('frase-dia').innerText = `"${fraseElegida}"`;
+        document.getElementById('chiste-dia').innerText = `"${chisteElegido}"`;
+    </script>
+
+</body>
+</html>
